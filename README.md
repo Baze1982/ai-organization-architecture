@@ -1,0 +1,37 @@
+# AI Organization Architecture & Governance
+
+English | [日本語](README.ja.md)
+
+A technical report on organizing work with browser-based AI services, existing tool integrations, and external information storage, with vendor neutrality as a design requirement.
+
+## Technical reports
+
+Final version — 10 December 2026
+
+| Language | Document |
+| --- | --- |
+| English | [Technical report (PDF)](AI_Organization_Architecture_EN.pdf) |
+| 日本語 | [技術報告書（PDF）](AI_Organization_Architecture_JA.pdf) |
+
+## Design principles
+
+- Human authority over final decisions.
+- A single authoritative source for shared rules.
+- Separation of logical roles, executors, and effective permissions.
+- Independent evaluation and preservation of authoritative records.
+- Preference for existing capabilities and minimal administrative overhead.
+- Holding affected operations when evidence is missing or conflicting.
+
+The architecture separates rules, decisions, work state, and information assets from the AI executor's conversation history. It does not require a dedicated API-based central orchestrator.
+
+## Current status
+
+As of 10 December 2026, two rule documents had entered into force for one management unit only. Eight additional rules had been prepared and approved as candidates, but were not yet effective. Limited reference retrieval and ordinary communication have been reported in operation.
+
+Vendor interoperability, strict technical enforcement, automatic activation, continuous monitoring, and overall autonomous operation have not been demonstrated. The report distinguishes design requirements, implementation, limited verification, and operating experience.
+
+## Publication scope
+
+This repository contains technical documentation, not a deployable software product. Internal rules, confidential configurations, individual case records, and detailed internal evidence are not included.
+
+No separate open-source or open-content license is specified for these documents.
