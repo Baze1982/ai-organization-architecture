@@ -30,6 +30,12 @@ As of 10 December 2026, two rule documents had entered into force for one manage
 
 Vendor interoperability, strict technical enforcement, automatic activation, continuous monitoring, and overall autonomous operation have not been demonstrated. The report distinguishes design requirements, implementation, limited verification, and operating experience.
 
+## Related Projects
+
+- [Personal AI Engineering Infrastructure](https://github.com/Baze1982/personal-ai-engineering-infrastructure)
+
+  An AI-assisted engineering infrastructure inspired by semiconductor design workflows, focusing on engineering processes, development environments, and systematic workflow design.
+
 ## Publication scope
 
 This repository contains technical documentation, not a deployable software product. Internal rules, confidential configurations, individual case records, and detailed internal evidence are not included.
