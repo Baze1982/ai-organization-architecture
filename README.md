@@ -24,6 +24,17 @@ Final version — 10 December 2026
 
 The architecture separates rules, decisions, work state, and information assets from the AI executor's conversation history. It does not require a dedicated API-based central orchestrator.
 
+## From AAD to ADA
+
+This architecture is part of a broader research direction inspired by Electronic Design Automation (EDA):
+
+- **AAD — AI-Assisted Design:** Human-led engineering supported by AI.
+- **ADA — AI Design Automation:** Automation of engineering workflows through AI agents under human governance.
+
+AI Organization Architecture provides a conceptual foundation for this transition, emphasizing role separation, independent verification, quality assurance, traceability, and final human authority.
+
+AAD and ADA are used here as conceptual research terms. Fully autonomous engineering operations remain a research objective, not a demonstrated capability.
+
 ## Current status
 
 As of 10 December 2026, two rule documents had entered into force for one management unit only. Eight additional rules had been prepared and approved as candidates, but were not yet effective. Limited reference retrieval and ordinary communication have been reported in operation.
