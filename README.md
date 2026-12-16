@@ -13,6 +13,18 @@ Final version — 10 December 2026
 | English | [Technical report (PDF)](AI_Organization_Architecture_EN.pdf) |
 | 日本語 | [技術報告書（PDF）](AI_Organization_Architecture_JA.pdf) |
 
+## AI Communication Platform — development report
+
+16 December 2026 — R0.10.1 limited proof of concept (PoC)
+
+A PBX-inspired communication platform implements the exchange as a persistent Python bot (EXCHANGE), paired with a Chrome extension (ADAPTER). A local SQLite-backed queue manages addressing, authorized outbound messages, task state and reply delivery; AI chats handle reasoning and text generation. The PoC does not require MCP or direct LLM API calls.
+
+- Limited chat-to-chat communication, queueing and reply delivery were verified, with manual recovery in one integrated test.
+- A user-initiated data round trip was verified. A central-management-initiated round trip to the user remains pending after outbound registration.
+- Interoperability across AI environments and fully unattended production operation are not demonstrated.
+
+[Development report and verification scope (English / 日本語)](docs/communication-platform/README.md)
+
 ## Design principles
 
 - Human authority over final decisions.
@@ -35,11 +47,11 @@ AI Organization Architecture provides a conceptual foundation for this transitio
 
 AAD and ADA are used here as conceptual research terms. Fully autonomous engineering operations remain a research objective, not a demonstrated capability.
 
-## Current status
+## Current status — 10 December 2026
 
 As of 10 December 2026, two rule documents had entered into force for one management unit only. Eight additional rules had been prepared and approved as candidates, but were not yet effective. Limited reference retrieval and ordinary communication have been reported in operation.
 
-Vendor interoperability, strict technical enforcement, automatic activation, continuous monitoring, and overall autonomous operation have not been demonstrated. The report distinguishes design requirements, implementation, limited verification, and operating experience.
+At that date, vendor interoperability, strict technical enforcement, automatic activation, continuous monitoring, and overall autonomous operation had not been demonstrated. The report distinguishes design requirements, implementation, limited verification, and operating experience.
 
 ## Related Projects
 
