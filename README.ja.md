@@ -15,6 +15,8 @@
 
 ## AI通信基盤 — 開発報告書
 
+**運用状況（2026年12月19日）：** ChatGPTへのブラウザ拡張機能を介した自動通信は、適用される利用規約との適合性確認のため一時停止しています。過去の限定PoCの結果は変更しません。[運用状況の詳細](https://github.com/Baze1982/ai-organization-architecture/tree/main/docs/communication-platform)。
+
 2026年12月16日 — R0.10.1 限定PoC
 
 PBXの考え方を応用し、通信交換機をPython製の常駐Bot（EXCHANGE）として実装し、Chrome拡張機能（ADAPTER）と組み合わせた通信基盤です。SQLiteによる永続キューで宛先、発信許可、処理状態及び返信配送を管理し、AIチャットが判断・文章生成を担います。MCPやLLM APIの直接呼出しを必要としないPoCです。

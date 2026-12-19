@@ -15,6 +15,8 @@ Final version — 10 December 2026
 
 ## AI Communication Platform — development report
 
+**Operational status (19 December 2026):** Automated communication with ChatGPT through the browser extension is paused pending review of compliance with applicable Terms of Use. The historical PoC results below remain unchanged. [Full status note](https://github.com/Baze1982/ai-organization-architecture/tree/main/docs/communication-platform).
+
 16 December 2026 — R0.10.1 limited proof of concept (PoC)
 
 A PBX-inspired communication platform implements the exchange as a persistent Python bot (EXCHANGE), paired with a Chrome extension (ADAPTER). A local SQLite-backed queue manages addressing, authorized outbound messages, task state and reply delivery; AI chats handle reasoning and text generation. The PoC does not require MCP or direct LLM API calls.

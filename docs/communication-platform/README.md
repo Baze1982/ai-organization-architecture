@@ -2,6 +2,12 @@
 
 Development report / 開発報告書 — 16 December 2026 / 2026年12月16日
 
+## Operational status update / 運用状況の追記 (19 December 2026 / 2026年12月19日)
+
+Automated communication with ChatGPT through the browser extension is temporarily suspended while compliance with applicable Terms of Use is being assessed. The development report remains available as a historical record of the limited proof of concept and tests. Research on the exchange architecture, communication protocols and standard libraries is treated separately from service-specific integration. This notice does not represent a determination or approval by OpenAI.
+
+ChatGPTとのブラウザ拡張機能を介した自動通信は、適用される利用規約との適合性を確認するため、現在一時停止しています。本開発報告書は過去の限定PoCと試験の記録として維持します。交換機の設計、通信プロトコル及び標準ライブラリの研究開発は、特定サービスに依存する接続方式と区別して扱います。本注記はOpenAIによる適合性判断又は承認を意味するものではありません。
+
 ## Documents / 資料
 
 | Language / 言語 | Document / 資料 |
