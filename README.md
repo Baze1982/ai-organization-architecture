@@ -2,67 +2,66 @@
 
 English | [日本語](README.ja.md)
 
-A technical report on organizing work with browser-based AI services, existing tool integrations, and external information storage, with vendor neutrality as a design requirement.
+**Organizing AI-assisted work through defined roles, decision authority and traceable governance.**
 
-## Technical reports
+This technical research concerns how multiple AI executors can work within an organization using browser-based AI services, existing tool integrations and external information storage. Vendor neutrality is a design requirement; the architecture is not dependent on a dedicated API-based central orchestrator.
 
-Final version — 10 December 2026
+It forms the organizational and governance layer of the [Personal AI-Assisted Engineering Infrastructure](https://github.com/Baze1982/personal-ai-engineering-infrastructure).
 
-| Language | Document |
+## Public technical reports
+
+| Report | English | 日本語 | Published scope |
+| --- | --- | --- | --- |
+| AI Organization Architecture & Governance, 10 Dec 2026 | [PDF](AI_Organization_Architecture_EN.pdf) | [PDF](AI_Organization_Architecture_JA.pdf) | Final technical report; design and limited operating evidence |
+| AI Communication Platform, 16 Dec 2026 | [PDF](docs/communication-platform/AI_Communication_Platform_Development_Report_EN.pdf) | [PDF](docs/communication-platform/AI_Communication_Platform_Development_Report_JA.pdf) | R0.10.1 limited proof of concept |
+
+## Organizational design
+
+| Principle | Responsibility |
 | --- | --- |
-| English | [Technical report (PDF)](AI_Organization_Architecture_EN.pdf) |
-| 日本語 | [技術報告書（PDF）](AI_Organization_Architecture_JA.pdf) |
+| Human authority | Final decisions and approvals remain with the human owner. |
+| Shared rules | A single authoritative source defines common rules. |
+| Separation of roles and permissions | Logical roles, executors and effective permissions are distinct. |
+| Verification and evidence | Independent evaluation and preservation of authoritative records. |
+| Operational efficiency | Prefer existing capabilities and minimize administrative overhead. |
+| Controlled action | Hold affected operations when prerequisites or evidence are missing or conflicting. |
 
-## AI Communication Platform — development report
+Rules, decisions, work state and information assets are separated from individual AI conversation histories.
 
-**Operational status (19 December 2026):** Automated communication with ChatGPT through the browser extension is paused pending review of compliance with applicable Terms of Use. The historical PoC results below remain unchanged. [Full status note](https://github.com/Baze1982/ai-organization-architecture/tree/main/docs/communication-platform).
+**Published baseline (10 December 2026):** Two rule documents had entered into force for one management unit only. Eight additional rules had been prepared and approved as candidates but were not yet effective. Limited reference retrieval and ordinary communication had been reported in operation. At that date, vendor interoperability, strict technical enforcement, automatic activation, continuous monitoring and overall autonomous operation were unverified.
 
-16 December 2026 — R0.10.1 limited proof of concept (PoC)
+This is a dated account, not a current system-wide acceptance decision.
 
-A PBX-inspired communication platform implements the exchange as a persistent Python bot (EXCHANGE), paired with a Chrome extension (ADAPTER). A local SQLite-backed queue manages addressing, authorized outbound messages, task state and reply delivery; AI chats handle reasoning and text generation. The PoC does not require MCP or direct LLM API calls.
+## AI Communication Platform
 
-- Limited chat-to-chat communication, queueing and reply delivery were verified, with manual recovery in one integrated test.
-- A user-initiated data round trip was verified. A central-management-initiated round trip to the user remains pending after outbound registration.
-- Interoperability across AI environments and fully unattended production operation are not demonstrated.
+**Operational status (19 December 2026):** Automated communication with ChatGPT through the browser extension is paused pending review of applicable Terms of Use. Historical PoC results remain unchanged. This notice does not imply approval or a compliance determination by OpenAI.
 
-[Development report and verification scope (English / 日本語)](docs/communication-platform/README.md)
+The PBX-inspired limited PoC separates AI reasoning and message generation from deterministic communication control: a persistent Python bot (EXCHANGE), Chrome extension (ADAPTER), and SQLite-backed state and message queues. It does not require MCP or direct LLM API calls.
 
-## Design principles
+| Evaluation within R0.10.1 | Published result |
+| --- | --- |
+| Chat-to-chat communication, queueing and reply delivery | Verified within the limited test scope; manual recovery in one integrated test |
+| User-initiated data round trip | Verified |
+| Central-management-initiated round trip to the user | Pending after outbound registration |
+| Cross-network and cross-AI-environment communication; unattended production operation | Not demonstrated |
 
-- Human authority over final decisions.
-- A single authoritative source for shared rules.
-- Separation of logical roles, executors, and effective permissions.
-- Independent evaluation and preservation of authoritative records.
-- Preference for existing capabilities and minimal administrative overhead.
-- Holding affected operations when evidence is missing or conflicting.
+[Communication Platform: reports, verification scope and status](docs/communication-platform/README.md)
 
-The architecture separates rules, decisions, work state, and information assets from the AI executor's conversation history. It does not require a dedicated API-based central orchestrator.
+## Research direction — From EDA to AAD, Toward ADA
 
-## From AAD to ADA
+![Electronic Design Automation → AI-Assisted Design → AI Design Automation](https://raw.githubusercontent.com/Baze1982/Baze1982/main/assets/research-direction.png)
 
-This architecture is part of a broader research direction inspired by Electronic Design Automation (EDA):
+This architecture supports the research direction from human-led AI-assisted design (AAD) to coordinated AI design automation (ADA) under human governance. Role separation, independent evaluation, quality assurance and traceability support that transition. Fully autonomous engineering remains a research objective, not a demonstrated capability.
 
-- **AAD — AI-Assisted Design:** Human-led engineering supported by AI.
-- **ADA — AI Design Automation:** Automation of engineering workflows through AI agents under human governance.
+## Related projects
 
-AI Organization Architecture provides a conceptual foundation for this transition, emphasizing role separation, independent verification, quality assurance, traceability, and final human authority.
-
-AAD and ADA are used here as conceptual research terms. Fully autonomous engineering operations remain a research objective, not a demonstrated capability.
-
-## Current status — 10 December 2026
-
-As of 10 December 2026, two rule documents had entered into force for one management unit only. Eight additional rules had been prepared and approved as candidates, but were not yet effective. Limited reference retrieval and ordinary communication have been reported in operation.
-
-At that date, vendor interoperability, strict technical enforcement, automatic activation, continuous monitoring, and overall autonomous operation had not been demonstrated. The report distinguishes design requirements, implementation, limited verification, and operating experience.
-
-## Related Projects
-
-- [Personal AI Engineering Infrastructure](https://github.com/Baze1982/personal-ai-engineering-infrastructure)
-
-  An AI-assisted engineering infrastructure inspired by semiconductor design workflows, focusing on engineering processes, development environments, and systematic workflow design.
+- [Personal AI-Assisted Engineering Infrastructure](https://github.com/Baze1982/personal-ai-engineering-infrastructure) — overall engineering architecture, development practices and reusable libraries.
+- [AI Engineering Standard Library](https://github.com/Baze1982/ai-engineering-standard-library) — deterministic processing, typed interchange and local transfer.
+- [AI Organization Observations](https://github.com/Baze1982/ai-organization-observations) — continuing observations and provisional analysis of AI organizational behavior.
+- [Engineering profile and portfolio](https://github.com/Baze1982).
 
 ## Publication scope
 
-This repository contains technical documentation, not a deployable software product. Internal rules, confidential configurations, individual case records, and detailed internal evidence are not included.
+This repository contains technical reports and documentation, not a deployable software product. Internal rules, confidential configurations, individual case records and detailed internal evidence are not included.
 
 No separate open-source or open-content license is specified for these documents.
